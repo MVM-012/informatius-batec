@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Informatius Batec</title>
+    <link href="https://mvm-012.github.io/informatius-batec/feed.xml" rel="self" />
+    <link href="https://mvm-012.github.io/informatius-batec" />
+    <updated>2026-12-23T21:25:45+01:00</updated>
+    <author>
+        <name>MVM</name>
+    </author>
+    <id>https://mvm-012.github.io/informatius-batec</id>
+
+    <entry>
+        <title>Informatius Batec ja té nova web</title>
+        <author>
+            <name>MVM</name>
+        </author>
+        <link href="https://mvm-012.github.io/informatius-batec/informatius-batec-ja-te-nova-web/"/>
+        <id>https://mvm-012.github.io/informatius-batec/informatius-batec-ja-te-nova-web/</id>
+
+        <updated>2026-12-23T20:03:36+01:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Informatius Batec estrena una nova etapa. Treballem per oferir informació, actualitat i notícies de manera clara i propera als nostres lectors.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p><code>Informatius Batec estrena una nova etapa. Treballem per oferir informació, actualitat i notícies de manera clara i propera als nostres lectors.</code></p>
+            ]]>
+        </content>
+    </entry>
+</feed>

@@ -1,0 +1,27 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Informatius Batec",
+    "description": "",
+    "home_page_url": "https://mvm-012.github.io/informatius-batec",
+    "feed_url": "https://mvm-012.github.io/informatius-batec/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "MVM"
+    },
+    "items": [
+        {
+            "id": "https://mvm-012.github.io/informatius-batec/informatius-batec-ja-te-nova-web/",
+            "url": "https://mvm-012.github.io/informatius-batec/informatius-batec-ja-te-nova-web/",
+            "title": "Informatius Batec ja té nova web",
+            "summary": "Informatius Batec estrena una nova etapa. Treballem per oferir informació, actualitat i notícies de manera clara i propera als nostres lectors.",
+            "content_html": "<p><code>Informatius Batec estrena una nova etapa. Treballem per oferir informació, actualitat i notícies de manera clara i propera als nostres lectors.</code></p>",
+            "author": {
+                "name": "MVM"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-23T20:03:36+01:00",
+            "date_modified": "2026-12-23T21:25:45+01:00"
+        }
+    ]
+}

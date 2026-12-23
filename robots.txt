@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://mvm-012.github.io/informatius-batec/sitemap.xml
